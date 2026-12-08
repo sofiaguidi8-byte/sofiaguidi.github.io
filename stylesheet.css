@@ -23,7 +23,7 @@ nav ul {
     list-style-type: none;
 }
 nav li a {
-    font-family: mono;
+    font-family: monospace;
     color: #000000;
     font-size: 16px;
     text-decoration: none;
