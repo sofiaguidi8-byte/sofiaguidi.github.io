@@ -19,10 +19,11 @@ nav {
 }
 
 nav ul {
-    padding: 30px;
+    padding: 0px;
     display: flex;
     justify-content: space-between;
     list-style-type: none;
+
 }
 nav li a {
     font-family: monospace;
